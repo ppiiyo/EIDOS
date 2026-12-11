@@ -29,3 +29,8 @@
 - Namespaced L1/L2 cache keys (`tenantId:indexName:catalogVersion`) + scoped invalidation
 - Honest Recall@K evaluation (`HNSWIndex.searchExact` / `evaluateRecallAtK`)
 - RBAC enforcement, JWT `jti` revocation (`POST /v1/admin/jwt/revoke`), authenticated `/metrics` (unless `EIDOS_METRICS_PUBLIC=1`)
+
+## Dependency pins (Fastify 4)
+
+- `@fastify/rate-limit`: `^9.1.0` (10+/11.x requires Fastify 5.x)
+- `@fastify/swagger`: `8.x` / `@fastify/swagger-ui`: `4.x`
